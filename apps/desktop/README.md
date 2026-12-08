@@ -1,4 +1,4 @@
-# OpenCut Desktop
+# CapCut Pro Desktop
 
 Built with [GPUI](https://www.gpui.rs).
 

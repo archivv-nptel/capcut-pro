@@ -76,7 +76,7 @@ jobs:
           fi
 
       - name: Check the desktop app
-        run: cargo check --locked -p opencut-desktop
+        run: cargo check --locked -p capcut-pro-desktop
 
       - name: Build the desktop app
-        run: cargo build --locked --release -p opencut-desktop
+        run: cargo build --locked --release -p capcut-pro-desktop

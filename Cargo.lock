@@ -738,6 +738,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "capcut-pro-desktop"
+version = "0.1.0"
+dependencies = [
+ "gpui",
+]
+
+[[package]]
 name = "cbc"
 version = "0.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3565,13 +3572,6 @@ checksum = "a0b3d059e795d52b8a72fef45658620edd4d9c359b338564aa14391ffa511ed5"
 dependencies = [
  "is-wsl",
  "libc",
-]
-
-[[package]]
-name = "opencut-desktop"
-version = "0.1.0"
-dependencies = [
- "gpui",
 ]
 
 [[package]]

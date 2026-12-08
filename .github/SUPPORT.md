@@ -1,21 +1,20 @@
 # Getting Help
 
-Thanks for using OpenCut! If you need help, here are your options:
+Thanks for using CapCut Pro! If you need help, here are your options:
 
 ## Documentation
 
 - Check our [README](../README.md) for basic setup instructions
-- Review the [Contributing Guidelines](CONTRIBUTING.md) for development setup
 
 ## Issues
 
-- **Bug reports**: Use the bug report template
+- **Bug reports**: Use the bug report template in [GitHub Issues](https://github.com/archivv-nptel/capcut-pro/issues/new/choose)
 - **Feature requests**: Use the feature request template
 - **Questions**: Use GitHub Discussions for general questions
 
 ## Community
 
-- Join our discussions on GitHub
+- Join our [discussions on GitHub](https://github.com/archivv-nptel/capcut-pro/discussions)
 - Follow the [Code of Conduct](CODE_OF_CONDUCT.md)
 
 ## Response Times
@@ -24,4 +23,4 @@ Thanks for using OpenCut! If you need help, here are your options:
 - Feature requests may take longer to evaluate
 - Security issues are handled with priority
 
-We appreciate your patience and contributions to making OpenCut better!
+We appreciate your patience and contributions to making CapCut Pro better!

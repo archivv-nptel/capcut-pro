@@ -16,7 +16,15 @@ export const Route = createRootRoute({
         content: 'width=device-width, initial-scale=1',
       },
       {
-        title: 'OpenCut rewrite | beta.opencut.app',
+        title: 'CapCut Pro',
+      },
+      {
+        name: 'description',
+        content: 'CapCut Pro is a free and open source video editor in development.',
+      },
+      {
+        property: 'og:title',
+        content: 'CapCut Pro',
       },
     ],
     links: [
